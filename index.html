@@ -7,17 +7,17 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#231942">
+<meta name="theme-color" content="#1C4130">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Alborada">
 <style>
-html,body{margin:0;height:100%;background:#F3F1F8;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#231942}
-@media (prefers-color-scheme: dark){html,body{background:#150F29;color:#F1EEFB}}
+html,body{margin:0;height:100%;background:#F5F2EA;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1B2B24}
+@media (prefers-color-scheme: dark){html,body{background:#0F1713;color:#F1EEFB}}
 iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:transparent}
 #msg{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
-#msg img{width:84px;height:84px;border-radius:20px}
-#msg a,#msg button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;background:#FF5D8F;color:#2A0A17;text-decoration:none}
+#msg img{width:132px;height:132px;border-radius:26px}
+#msg a,#msg button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;background:#8E2C3F;color:#fff;text-decoration:none}
 .oculto{display:none!important}
 </style>
 </head>
@@ -26,7 +26,7 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:transpa
 <iframe id="app" title="Club Alborada Linares" allow="clipboard-write; web-share; fullscreen" class="oculto"></iframe>
 <script>
 // >>> PEGA AQUÍ la dirección de tu portal (la que termina en /exec) <<<
-var APP_URL = 'https://script.google.com/macros/s/AKfycbz4cV6vL0svOJwL66EFe8RVNLIqxT4qXedKxnn9X_Lap21YWGFBeEdUhnjXpbiJkqZV/exec';
+var APP_URL = 'PEGA_AQUI_LA_URL_DEL_PORTAL';
 
 var $ = function (id) { return document.getElementById(id); };
 var ok = /^https:\/\/script\.google\.com\/macros\/s\/[^\s]+\/exec$/.test(APP_URL);
